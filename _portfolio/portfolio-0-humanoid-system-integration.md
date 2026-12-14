@@ -1,6 +1,6 @@
 ---
 title: "Humanoid Robot System Integration and Deployment"
-excerpt: "Research internship at PEI Lab, HKUST (June–July 2026). Led a small team in establishing a Unitree G1 experimental platform, integrating robot hardware, workstation networking, and PICO 4 Ultra VR communication, and deploying a SONIC-based whole-body teleoperation and motion data collection pipeline for agentic humanoid robotics research."
+excerpt: "**Research Internship at PEI Lab, HKUST (June–July 2026)**. Led a small team in establishing a Unitree G1 experimental platform, integrating robot hardware, workstation networking, and PICO 4 Ultra VR communication, and deploying a SONIC-based whole-body teleoperation and motion data collection pipeline for agentic humanoid robotics research."
 collection: portfolio
 permalink: /portfolio/humanoid-system-integration/
 ---

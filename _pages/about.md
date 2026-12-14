@@ -46,10 +46,15 @@ Publications
 
 ### [SP-HLM: Sparse-Pose-Driven Motion Generation and Whole-Body Control for Humanoid Loco-Manipulation](https://sp-hlm.github.io/)
 
-Zhaohui Yang\*, Quanbao Lin\*, Chengqi Shi\*, **Zhenglang Weng**, Jicheng Lin, Boyu Chen, Tengjie Zhu, Guanzhu Ren, Jiahao Xu, Yang Feng, Xiaokang Yang, Yao Mu
-
+Zhaohui Yang\*, Quanbao Lin\*, Chengqi Shi\*, **Zhenglang Weng**, Jicheng Lin, Boyu Chen, Tengjie Zhu, Guanzhu Ren, Jiahao Xu, Yang Feng, Xiaokang Yang, Yao Mu<sup>†</sup>
 *Submitted to ICRA 2027*
 [Project Website](https://sp-hlm.github.io/)
+
+
+### Beyond Navigation Arrival: Online Alignment and Verification for Humanoid Mobile Manipulation
+
+Junhao Li, YuYang Chen, Bosco Cheung, Yunxin Liu, Zhengyang Yan, Fangqi Zhu, Xuanzhi Feng, Zhongheng Liu, **Zhenglang Weng**, Xiaoyi Pang, Song Guo<sup>†</sup>
+*Submitted to RSS 2027*
 
 Contact
 ======
